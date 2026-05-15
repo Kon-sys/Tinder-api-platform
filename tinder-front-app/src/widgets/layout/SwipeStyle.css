@@ -1,0 +1,72 @@
+.swipe-header {
+    width: 1470px;
+    height: 250px;
+    display: flex;
+    align-items: flex-start;
+    box-sizing: border-box;
+    position: relative;
+    background: linear-gradient(
+            to bottom,
+            rgba(0, 0, 0, 1) 0%,
+            rgba(0, 0, 0, 0) 100%
+    );
+}
+
+.swipe-header__logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    margin-left: 170px;
+    margin-top: 10px;
+    flex-shrink: 0;
+    text-decoration: none;
+}
+
+.swipe-header__logo-img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    display: block;
+}
+
+.swipe-header__nav {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+    margin-top: 10px;
+    height: 40px;
+}
+
+.swipe-header__item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+/* свайпы / анкеты */
+.swipe-header__item--swipe img {
+    width: 30px;
+    height: 25px;
+    object-fit: contain;
+    display: block;
+}
+
+/* кто лайкнул */
+.swipe-header__item--likes img {
+    width: 30px;
+    height: 28px;
+    object-fit: contain;
+    display: block;
+}
+
+/* профиль */
+.swipe-header__item--profile img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+    display: block;
+}

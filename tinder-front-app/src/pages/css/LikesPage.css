@@ -1,0 +1,438 @@
+.likes-page {
+    position: relative;
+    width: 1470px;
+    height: 833px;
+    background-image: url("/assets/images/background-swipe.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow: hidden;
+}
+
+.likes-page__container {
+    position: absolute;
+    top: 89px;
+    left: 95px;
+    width: 1280px;
+    height: 620px;
+    display: flex;
+    gap: 33px;
+}
+
+.likes-sidebar {
+    width: 320px;
+    height: 620px;
+    background: rgba(0, 0, 0, 0.6);
+    border-radius: 31px;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.likes-sidebar__title-wrap {
+    padding-top: 18px;
+}
+
+.likes-sidebar__title {
+    margin: 0;
+    text-align: center;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.likes-sidebar__content {
+    padding: 26px 18px 18px;
+    box-sizing: border-box;
+}
+
+.likes-sidebar__text {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.78);
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 1.45;
+}
+
+.likes-sidebar__count {
+    margin-top: 18px;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.likes-sidebar__count span {
+    color: #ff8a3d;
+    font-weight: 600;
+}
+
+.likes-sidebar__mini-list {
+    margin-top: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.likes-sidebar__mini-card {
+    width: 100%;
+    min-height: 76px;
+    border-radius: 22px;
+    background: rgba(255, 255, 255, 0.05);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid transparent;
+    transition: 0.2s ease;
+}
+
+.likes-sidebar__mini-card--active {
+    border-color: rgba(218, 116, 47, 0.8);
+    background: rgba(218, 116, 47, 0.14);
+    box-shadow: 0 0 0 2px rgba(218, 116, 47, 0.12);
+}
+
+.likes-sidebar__mini-card-image {
+    width: 56px;
+    height: 56px;
+    border-radius: 18px;
+    object-fit: cover;
+    display: block;
+    flex-shrink: 0;
+}
+
+.likes-sidebar__mini-card-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+}
+
+.likes-sidebar__mini-card-name {
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.likes-sidebar__mini-card-country {
+    margin-top: 4px;
+    color: rgba(255, 255, 255, 0.58);
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    font-weight: 300;
+    line-height: 1.2;
+}
+
+.likes-sidebar__empty {
+    margin-top: 30px;
+    color: rgba(255, 255, 255, 0.62);
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.likes-main {
+    width: 927px;
+    height: 620px;
+    position: relative;
+}
+
+.likes-card-container {
+    width: 851px;
+    height: 620px;
+    margin-left: 0;
+}
+
+.likes-card {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    background: rgba(0, 0, 0, 0.6);
+    border-radius: 42px;
+    overflow: hidden;
+    cursor: grab;
+    user-select: none;
+}
+
+.likes-card:active {
+    cursor: grabbing;
+}
+
+.likes-card__left {
+    position: relative;
+    width: 500px;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 42px 0 0 42px;
+}
+
+.likes-card__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.likes-card__left:hover .likes-card__image {
+    transform: scale(1.03);
+}
+
+.likes-card__actions {
+    position: absolute;
+    left: 50%;
+    bottom: 16px;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 86px;
+    z-index: 10;
+}
+
+.likes-card__action {
+    width: 70px;
+    height: 70px;
+    padding: 0;
+    margin: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    appearance: none;
+    -webkit-appearance: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    flex-shrink: 0;
+    transform: scale(1.08);
+    transition: 0.2s;
+}
+
+.likes-card__action--like:hover {
+    filter: drop-shadow(0 0 12px rgba(0, 255, 150, 0.6));
+}
+
+.likes-card__action--dislike:hover {
+    filter: drop-shadow(0 0 12px rgba(255, 80, 80, 0.6));
+}
+
+.likes-card__action-icon {
+    width: 70px;
+    height: 70px;
+    display: block;
+    object-fit: contain;
+}
+
+.likes-card__right {
+    width: 351px;
+    height: 100%;
+    box-sizing: border-box;
+    position: relative;
+}
+
+.likes-card__header {
+    position: relative;
+    left: 48px;
+    top: 27px;
+}
+
+.likes-card__name {
+    margin: 0;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+}
+
+.likes-card__about-interest {
+    position: absolute;
+    top: 127px;
+    left: 48px;
+}
+
+.likes-card__about__title {
+    margin: 0;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+    font-weight: 200;
+}
+
+.likes-card__interests {
+    position: absolute;
+    top: 171px;
+    left: 48px;
+    width: 255px;
+    min-height: 76px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.likes-card__interests-row {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.likes-card__interests-row--second {
+    margin-top: 12px;
+}
+
+.likes-card__tag {
+    height: 30px;
+    min-width: 74px;
+    max-width: 118px;
+    padding: 0 10px;
+    border-radius: 999px;
+    box-sizing: border-box;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    backdrop-filter: blur(6px);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.18);
+}
+
+.likes-card__tag-icon {
+    flex-shrink: 0;
+    font-size: 12px;
+    line-height: 1;
+    transform: translateY(-0.5px);
+}
+
+.likes-card__tag-text {
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+.likes-card__location {
+    position: relative;
+    width: 194px;
+    height: 72px;
+    top: 270px;
+    left: 38px;
+    display: flex;
+    align-items: center;
+}
+
+.likes-card__location-icon {
+    display: block;
+    flex-shrink: 0;
+}
+
+.likes-card__location-text {
+    margin: 0 0 0 4px;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: 25px;
+    font-weight: 200;
+    line-height: 1;
+}
+
+.likes-card__about {
+    width: 292px;
+    height: 158px;
+    margin-left: 29px;
+    margin-top: 344px;
+    background-color: #CF6329;
+    border-radius: 32px 32px 0 0;
+}
+
+.likes-card__about-title {
+    position: relative;
+    top: 20px;
+    left: 20px;
+    display: flex;
+    align-items: center;
+    height: 20px;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0.1em;
+}
+
+.likes-card__about-text-container {
+    position: relative;
+    top: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 251px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.likes-card__about-text {
+    width: 251px;
+    min-height: 70px;
+    margin: 0;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    font-weight: 300;
+    line-height: normal;
+    letter-spacing: 0;
+    text-align: justify;
+}
+
+.likes-empty-state {
+    width: 851px;
+    height: 620px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.likes-empty-state__box {
+    width: 540px;
+    min-height: 220px;
+    border-radius: 36px;
+    background: rgba(0, 0, 0, 0.58);
+    backdrop-filter: blur(10px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 32px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.likes-empty-state__title {
+    margin: 0;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: 34px;
+    font-weight: 600;
+}
+
+.likes-empty-state__text {
+    margin: 18px 0 0;
+    color: rgba(255, 255, 255, 0.72);
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 1.5;
+    max-width: 360px;
+}

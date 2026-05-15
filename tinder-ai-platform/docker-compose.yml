@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: tinder-ai-postgres
+    environment:
+      POSTGRES_DB: tinder_ai
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - tinder_ai_postgres_data:/var/lib/postgresql/data
+
+volumes:
+  tinder_ai_postgres_data:

@@ -1,0 +1,971 @@
+.swipe-page {
+    position: absolute;
+    width: 1470px;
+    height: 833px;
+    background-image: url("../../assets/images/background-swipe.png");
+}
+
+.chats-panel {
+    position: absolute;
+    width: 320px;
+    height: 620px;
+    top: 89px;
+    left: 133px;
+    background: rgba(0, 0, 0, 0.6);
+    border-radius: 31px;
+}
+
+.chats-panel__text {
+    position: relative;
+    top: 15px;
+}
+
+h3 {
+    text-align: center;
+    color: white;
+    font-family: "Poppins", sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.chats-panel__filter {
+    position: relative;
+    width: 283px;
+    height: 26px;
+    top: 23px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.chats-panel__filter__title {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+h4 {
+    margin: 0;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: 17px;
+    font-weight: 200;
+}
+
+.chats-panel__filter__icon {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.chats-panel__filter__icon__img {
+    display: block;
+    object-fit: contain;
+}
+
+.chat-list {
+    position: absolute;
+    top: 114px;
+    left: 18.5px;
+    width: 283px;
+    max-height: 440px;
+    overflow-y: auto;
+}
+
+.chat-item {
+    width: 283px;
+    height: 64px;
+    display: flex;
+    align-items: flex-start;
+    position: relative;
+    margin-bottom: 24px;
+}
+
+.chat-item__avatar {
+    width: 64px;
+    height: 64px;
+    border-radius: 21px;
+    background: #d9d9d9;
+    flex-shrink: 0;
+}
+
+.chat-item__avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 21px;
+    display: block;
+}
+
+.chat-item__name {
+    margin-left: 17px;
+    margin-top: 14px;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: 6%;
+}
+
+.profile-card-container {
+    position: absolute;
+    width: 851px;
+    height: 620px;
+    top: 89px;
+    left: 486px;
+}
+
+.profile-card {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    background: rgba(0, 0, 0, 0.6);
+    border-radius: 42px;
+    overflow: hidden;
+}
+
+.profile-card__left {
+    position: relative;
+    width: 500px;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 42px 0 0 42px;
+}
+
+.profile-card__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.profile-card__left:hover .profile-card__image {
+    transform: scale(1.03);
+}
+
+.profile-card__actions {
+    position: absolute;
+    left: 50%;
+    bottom: 16px;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 86px;
+    z-index: 10;
+}
+
+.profile-card__action {
+    width: 70px;
+    height: 70px;
+    padding: 0;
+    margin: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    appearance: none;
+    -webkit-appearance: none;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+    flex-shrink: 0;
+    transform: scale(1.08);
+    transition: 0.2s;
+}
+
+.profile-card__action--like:hover {
+    filter: drop-shadow(0 0 12px rgba(0, 255, 150, 0.6));
+}
+
+.profile-card__action--dislike:hover {
+    filter: drop-shadow(0 0 12px rgba(255, 80, 80, 0.6));
+}
+
+.profile-card__action-icon {
+    width: 70px;
+    height: 70px;
+    display: block;
+    object-fit: contain;
+}
+
+.profile-card__right {
+    width: 351px;
+    height: 100%;
+    box-sizing: border-box;
+    position: relative;
+}
+
+.profile-card__header {
+    position: relative;
+    left: 48px;
+    top: 27px;
+}
+
+.profile-card__name {
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+}
+
+.profile-card__about-interest {
+    position: absolute;
+    top: 127px;
+    left: 48px;
+}
+
+.profile-card__about__title {
+    margin: 0;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+    font-weight: 200;
+}
+
+.profile-card__interests {
+    position: absolute;
+    top: 171px;
+    left: 48px;
+    width: 255px;
+    min-height: 76px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.profile-card__interests-row {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.profile-card__interests-row--second {
+    margin-top: 12px;
+}
+
+.profile-card__tag {
+    height: 30px;
+    min-width: 74px;
+    max-width: 118px;
+    padding: 0 10px;
+    border-radius: 999px;
+    box-sizing: border-box;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    backdrop-filter: blur(6px);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.18);
+}
+
+.profile-card__tag-icon {
+    flex-shrink: 0;
+    font-size: 12px;
+    line-height: 1;
+    transform: translateY(-0.5px);
+}
+
+.profile-card__tag-text {
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+.profile-card__location {
+    position: relative;
+    width: 194px;
+    height: 72px;
+    top: 270px;
+    left: 38px;
+
+    display: flex;
+    align-items: center;
+}
+
+.profile-card__location-icon {
+    display: block;
+    flex-shrink: 0;
+}
+
+.profile-card__location-text {
+    margin: 0 0 0 4px;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: 25px;
+    font-weight: 200;
+    line-height: 1;
+}
+
+.profile-card__about {
+    width: 292px;
+    height: 158px;
+    margin-left: 29px;
+    margin-top: 344px;
+    background-color: #CF6329;
+    border-radius: 32px 32px 0 0;
+}
+
+.profile-card__about-title {
+    position: relative;
+    top: 20px;
+    left: 20px;
+    display: flex;
+    align-items: center;
+    height: 20px;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0.1em;
+}
+
+.profile-card__about-text-container {
+    position: relative;
+    top: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 251px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.profile-card__about-text {
+    width: 251px;
+    min-height: 70px;
+    margin: 0;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    font-weight: 300;
+    line-height: normal;
+    letter-spacing: 0;
+    text-align: justify;
+}
+
+/* =========================
+   CHAT PAGE ADDON
+   НИЧЕГО СТАРОЕ НЕ ТРОГАЕМ
+   ========================= */
+
+/* активный чат в левом списке */
+.chat-item {
+    border: none;
+    background: transparent;
+    padding: 0;
+    text-align: left;
+    cursor: pointer;
+}
+
+.chat-item__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+    margin-left: 17px;
+    margin-top: 6px;
+}
+
+.chat-item__preview {
+    margin-top: 6px;
+    color: rgba(255, 255, 255, 0.55);
+    font-family: "Poppins", sans-serif;
+    font-size: 11px;
+    font-weight: 300;
+    line-height: 1.2;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 170px;
+}
+
+.chat-item__status-dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    margin-left: 6px;
+    border-radius: 50%;
+    background: #37d67a;
+    vertical-align: middle;
+}
+
+.chat-item--active {
+    border-radius: 22px;
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.chat-item--active .chat-item__name {
+    color: #ffffff;
+}
+
+.chat-item--active .chat-item__preview {
+    color: rgba(255, 255, 255, 0.72);
+}
+
+/* правый контейнер чата вместо profile-card-container */
+.chat-window-container {
+    position: absolute;
+    width: 851px;
+    height: 620px;
+    top: 89px;
+    left: 486px;
+}
+
+.chat-window {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border-radius: 42px;
+    overflow: hidden;
+    background: rgba(0, 0, 0, 0.56);
+    backdrop-filter: blur(10px);
+    display: flex;
+    flex-direction: column;
+}
+
+/* header */
+.chat-window__header {
+    width: 100%;
+    height: 88px;
+    padding: 0 28px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.chat-window__header-left {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.chat-window__avatar {
+    width: 54px;
+    height: 54px;
+    border-radius: 18px;
+    overflow: hidden;
+    flex-shrink: 0;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.chat-window__avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.chat-window__header-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 4px;
+}
+
+.chat-window__header-name {
+    display: flex;
+    align-items: center;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1;
+}
+
+.chat-window__status-dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    margin-left: 8px;
+    border-radius: 50%;
+    background: #37d67a;
+}
+
+.chat-window__header-subtitle {
+    color: rgba(255, 255, 255, 0.55);
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    font-weight: 300;
+    line-height: 1.2;
+}
+
+/* messages area */
+.chat-window__messages {
+    flex: 1;
+    padding: 22px 24px 18px;
+    box-sizing: border-box;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.chat-window__message {
+    width: 100%;
+    display: flex;
+}
+
+.chat-window__message--them {
+    justify-content: flex-start;
+}
+
+.chat-window__message--me {
+    justify-content: flex-end;
+}
+
+.chat-window__bubble {
+    max-width: 68%;
+    min-width: 120px;
+    padding: 14px 16px 20px;
+    border-radius: 22px;
+    position: relative;
+    box-sizing: border-box;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.14);
+}
+
+.chat-window__message--them .chat-window__bubble {
+    background: rgba(255, 255, 255, 0.10);
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    border-top-left-radius: 10px;
+}
+
+.chat-window__message--me .chat-window__bubble {
+    background: linear-gradient(135deg, rgba(232, 120, 51, 0.95) 0%, rgba(207, 99, 41, 0.95) 100%);
+    border-top-right-radius: 10px;
+}
+
+.chat-window__message-text {
+    margin: 0;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 1.45;
+    word-break: break-word;
+}
+
+.chat-window__message-time {
+    position: absolute;
+    right: 14px;
+    bottom: 6px;
+    color: rgba(255, 255, 255, 0.55);
+    font-family: "Poppins", sans-serif;
+    font-size: 10px;
+    font-weight: 300;
+    line-height: 1;
+}
+
+.chat-window__message--me .chat-window__message-time {
+    color: rgba(255, 255, 255, 0.78);
+}
+
+/* bottom */
+.chat-window__bottom {
+    width: 100%;
+    min-height: 96px;
+    padding: 14px 20px 18px;
+    box-sizing: border-box;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    background: rgba(255, 255, 255, 0.02);
+    display: flex;
+    align-items: center;
+}
+
+.chat-window__system-note {
+    width: 100%;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.56);
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    font-weight: 300;
+    line-height: 1.4;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+.chat-window__input-row {
+    width: 100%;
+    display: flex;
+    align-items: flex-end;
+    gap: 14px;
+}
+
+.chat-window__input {
+    flex: 1;
+    min-height: 56px;
+    max-height: 120px;
+    resize: none;
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.07);
+    color: #ffffff;
+    padding: 16px 18px;
+    box-sizing: border-box;
+    outline: none;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 1.35;
+    transition: 0.2s ease;
+}
+
+.chat-window__input::placeholder {
+    color: rgba(255, 255, 255, 0.38);
+}
+
+.chat-window__input:focus {
+    border-color: rgba(218, 116, 47, 0.8);
+    background: rgba(255, 255, 255, 0.10);
+    box-shadow: 0 0 0 3px rgba(218, 116, 47, 0.14);
+}
+
+.chat-window__send-btn {
+    width: 138px;
+    height: 56px;
+    border: none;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #ff8a3d 0%, #da742f 100%);
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+    flex-shrink: 0;
+}
+
+.chat-window__send-btn:hover:not(:disabled) {
+    transform: translateY(-1px);
+    box-shadow: 0 10px 18px rgba(218, 116, 47, 0.24);
+}
+
+.chat-window__send-btn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+/* scrollbar */
+.chat-window__messages::-webkit-scrollbar,
+.chat-list::-webkit-scrollbar {
+    width: 8px;
+}
+
+.chat-window__messages::-webkit-scrollbar-thumb,
+.chat-list::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.14);
+    border-radius: 999px;
+}
+
+.chat-window__messages::-webkit-scrollbar-track,
+.chat-list::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+/* =========================
+   FIX: анкета без наложений
+   ========================= */
+
+.profile-card__right {
+    width: 351px;
+    height: 100%;
+    box-sizing: border-box;
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    padding: 34px 34px 0 48px;
+    gap: 18px;
+}
+
+.profile-card__header {
+    position: static;
+    left: auto;
+    top: auto;
+}
+
+.profile-card__name {
+    margin: 0;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: 0.03em;
+}
+
+.profile-card__about-interest {
+    position: static;
+    top: auto;
+    left: auto;
+    margin: 0;
+}
+
+.profile-card__about__title {
+    margin: 0;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.25;
+}
+
+.profile-card__interests {
+    position: static;
+    top: auto;
+    left: auto;
+    width: 100%;
+    min-height: auto;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.profile-card__interests-row {
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.profile-card__interests-row--second {
+    margin-top: 0;
+}
+
+.profile-card__tag {
+    height: 30px;
+    min-width: auto;
+    max-width: 100%;
+    padding: 0 11px;
+}
+
+.profile-card__tag-text {
+    max-width: 118px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.profile-card__location {
+    position: static;
+    width: 100%;
+    height: auto;
+    top: auto;
+    left: auto;
+
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 8px;
+}
+
+.profile-card__location-icon {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+}
+
+.profile-card__location-text {
+    margin: 0;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: 25px;
+    font-weight: 400;
+    line-height: 1.1;
+}
+
+.profile-card__about {
+    width: 100%;
+    min-height: 150px;
+    height: auto;
+    margin: auto 0 0;
+    padding: 22px 20px;
+    box-sizing: border-box;
+
+    background-color: #cf6329;
+    border-radius: 32px 32px 0 0;
+}
+
+.profile-card__about-title {
+    position: static;
+    top: auto;
+    left: auto;
+    height: auto;
+    margin: 0 0 20px;
+
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: 0.1em;
+}
+
+.profile-card__about-text-container {
+    position: static;
+    top: auto;
+    left: auto;
+    transform: none;
+    width: 100%;
+    display: block;
+    text-align: left;
+}
+
+.profile-card__about-text {
+    width: 100%;
+    min-height: auto;
+    margin: 0;
+
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1.45;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+
+/* =========================
+   FIX: окно чата не на весь экран
+   ========================= */
+
+.swipe-container > .chat-window {
+    position: absolute;
+    width: 851px;
+    height: 620px;
+    top: 89px;
+    left: 486px;
+    border-radius: 42px;
+    overflow: hidden;
+}
+
+.chat-window {
+    background: rgba(0, 0, 0, 0.58);
+    backdrop-filter: blur(14px);
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-window__header {
+    width: 100%;
+    min-height: 88px;
+    height: 88px;
+    padding: 0 28px;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(15, 8, 22, 0.46);
+}
+
+.chat-window__back {
+    width: 34px;
+    height: 34px;
+    border: none;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 700;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.chat-window__avatar {
+    width: 54px;
+    height: 54px;
+    border-radius: 18px;
+    overflow: hidden;
+    flex-shrink: 0;
+    background: rgba(255, 255, 255, 0.12);
+}
+
+.chat-window__avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.chat-window__title-wrap {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.chat-window__title {
+    margin: 0;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.chat-window__subtitle {
+    color: rgba(255, 255, 255, 0.58);
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    line-height: 1.2;
+}
+
+.chat-window__messages {
+    flex: 1;
+    min-height: 0;
+    padding: 22px 24px;
+    box-sizing: border-box;
+    overflow-y: auto;
+
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.chat-window__input-row {
+    width: 100%;
+    min-height: 92px;
+    padding: 16px 20px;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: flex-end;
+    gap: 14px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(15, 8, 22, 0.46);
+}
+
+.chat-window__input {
+    flex: 1;
+    min-width: 0;
+    min-height: 56px;
+    max-height: 110px;
+}
+
+.chat-window__send-btn {
+    flex: 0 0 138px;
+}
